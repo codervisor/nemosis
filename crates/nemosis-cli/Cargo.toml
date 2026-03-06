@@ -1,0 +1,14 @@
+[package]
+name = "nemosis-cli"
+version.workspace = true
+edition.workspace = true
+description = "CLI for Nemosis — capture, distill, and onboard agent skills"
+
+[[bin]]
+name = "nemosis"
+path = "src/main.rs"
+
+[dependencies]
+nemosis-core = { path = "../nemosis-core" }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"

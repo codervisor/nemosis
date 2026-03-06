@@ -1,0 +1,22 @@
+{
+  "name": "@nemosis/cli",
+  "version": "0.0.1",
+  "description": "Nemosis CLI — Knowledge Osmosis for Agent Skills",
+  "license": "MIT",
+  "bin": {
+    "nemosis": "bin.js"
+  },
+  "files": [
+    "bin.js"
+  ],
+  "optionalDependencies": {
+    "@nemosis/cli-darwin-arm64": "0.0.1",
+    "@nemosis/cli-darwin-x64": "0.0.1",
+    "@nemosis/cli-linux-x64": "0.0.1",
+    "@nemosis/cli-windows-x64": "0.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codervisor/nemosis"
+  }
+}
